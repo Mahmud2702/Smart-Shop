@@ -1,0 +1,20 @@
+[
+  { 
+    "name": "Alice Green", 
+    "date": "2025-10-20", 
+    "rating": 5, 
+    "comment": "Fantastic products and lightning-fast delivery. SmartShop is my new go-to for electronics!" 
+  },
+  { 
+    "name": "Bob Smith", 
+    "date": "2025-10-18", 
+    "rating": 4, 
+    "comment": "Great selection. The product quality was excellent, though shipping took a day longer than expected." 
+  },
+  { 
+    "name": "Clara White", 
+    "date": "2025-10-15", 
+    "rating": 5, 
+    "comment": "The customer service was incredibly helpful when I had a question about my order. Highly recommend!" 
+  }
+]
